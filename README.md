@@ -4,7 +4,7 @@
 [![R-CMD-check](https://github.com/dapr12/bayesSampleMix/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/dapr12/bayesSampleMix/actions/workflows/R-CMD-check.yaml)
 [![Codecov test coverage](https://codecov.io/gh/dapr12/bayesSampleMix/graph/badge.svg)](https://app.codecov.io/gh/dapr12/bayesSampleMix)
 [![CRAN status](https://www.r-pkg.org/badges/version/bayesSampleMix)](https://CRAN.R-project.org/package=bayesSampleMix)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE.md)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/dapr12/bayesSampleMix/blob/main/LICENSE.md)
 <!-- badges: end -->
 
 **Contamination-aware Bayesian integration of probability and
@@ -153,10 +153,10 @@ paper. Run `citation("bayesSampleMix")` in R for BibTeX entries.
 
 Bug reports and pull requests are welcome at
 <https://github.com/dapr12/bayesSampleMix/issues>. See the
-[contributing guide](.github/CONTRIBUTING.md). This project follows a
-[Code of Conduct](.github/CODE_OF_CONDUCT.md).
+[contributing guide](https://github.com/dapr12/bayesSampleMix/blob/main/.github/CONTRIBUTING.md). This project follows a
+[Code of Conduct](https://github.com/dapr12/bayesSampleMix/blob/main/.github/CODE_OF_CONDUCT.md).
 
 ## License
 
 MIT © 2026 Diego Andrés Pérez Ruiz and Constanza Avalos Valdebenito. See
-[LICENSE.md](LICENSE.md).
+[LICENSE.md](https://github.com/dapr12/bayesSampleMix/blob/main/LICENSE.md).

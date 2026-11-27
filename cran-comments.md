@@ -1,3 +1,12 @@
+## Resubmission
+
+This is a resubmission. In this version I have:
+
+* Replaced the relative links to `LICENSE.md`, `.github/CONTRIBUTING.md` and
+  `.github/CODE_OF_CONDUCT.md` in README.md with absolute URLs to the
+  GitHub repository. These files are excluded from the package build, which
+  caused the "(possibly) invalid file URIs" note.
+
 ## Submission
 
 This is the first submission of bayesSampleMix to CRAN.
