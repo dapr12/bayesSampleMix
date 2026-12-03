@@ -9,7 +9,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/dapr12/bayesSampleMix/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/dapr12/bayesSampleMix/blob/v0.1.0/inst/CITATION)
 
 Pérez Ruiz, D. A. and Avalos Valdebenito, C. (2026). bayesSampleMix:
 Contamination-Aware Bayesian Integration of Probability and
